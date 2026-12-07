@@ -1,0 +1,247 @@
+{
+  "target_errors_per_round": 7,
+  "round_duration_seconds": 60,
+  "points_per_error": 100,
+  "time_bonus_per_second": 5,
+  "scenarios": [
+    {
+      "id": "home",
+      "title": "Segurança no Lar",
+      "subtitle": "Casa Completa 360° em Alta Definição",
+      "briefing": "Gire o corpo em 360° para observar a sala, a escada, a cozinha e a lavanderia ao seu redor.\nAponte o laser verde para as situações perigosas e aperte o GATILHO (ou botão A/X) para marcar 7 ERROS antes que 1 minuto acabe!",
+      "panorama": "res://assets/panoramas/home_360.jpg",
+      "hazards": [
+        {
+          "id": "home_outlet_fire",
+          "title": "Tomada sobrecarregada em curto",
+          "tip": "Nunca ligue vários adaptadores na mesma tomada; risco real de incêndio.",
+          "marker_yaw": -11.0,
+          "marker_pitch": -8.0,
+          "targets": [
+            { "yaw": -11.0, "pitch": -8.0, "radius": 10.5 }
+          ]
+        },
+        {
+          "id": "home_cord_toys_rug",
+          "title": "Fio solto, brinquedos e tapete dobrado",
+          "tip": "Mantenha áreas de passagem livres de cabos esticados, objetos e tapetes soltos.",
+          "marker_yaw": 16.0,
+          "marker_pitch": -28.0,
+          "targets": [
+            { "yaw": 18.0, "pitch": -28.0, "radius": 12.5 },
+            { "yaw": 3.0, "pitch": -26.0, "radius": 9.5 }
+          ]
+        },
+        {
+          "id": "home_candle_curtain",
+          "title": "Vela acesa encostada na cortina",
+          "tip": "Nunca deixe velas acesas perto de cortinas, tecidos ou correntes de vento.",
+          "marker_yaw": 33.0,
+          "marker_pitch": -6.0,
+          "targets": [
+            { "yaw": 33.0, "pitch": -7.0, "radius": 9.5 },
+            { "yaw": 133.0, "pitch": -14.0, "radius": 8.5 }
+          ]
+        },
+        {
+          "id": "home_stepladder",
+          "title": "Escada sem apoio ao trocar lâmpada",
+          "tip": "Desligue o disjuntor e nunca suba em escada instável sem auxílio na base.",
+          "marker_yaw": 63.0,
+          "marker_pitch": 10.0,
+          "targets": [
+            { "yaw": 62.0, "pitch": 13.0, "radius": 10.5 },
+            { "yaw": 67.0, "pitch": -2.0, "radius": 9.5 }
+          ]
+        },
+        {
+          "id": "home_stairs_phone",
+          "title": "Descendo escada no celular sem corrimão",
+          "tip": "Guarde o celular e segure sempre no corrimão ao usar escadas.",
+          "marker_yaw": 98.0,
+          "marker_pitch": 6.0,
+          "targets": [
+            { "yaw": 98.0, "pitch": 6.0, "radius": 12.0 }
+          ]
+        },
+        {
+          "id": "home_water_shock",
+          "title": "Extensão energizada na poça d'água",
+          "tip": "Água e eletricidade provocam choques fatais; seque o piso e afaste cabos.",
+          "marker_yaw": 152.0,
+          "marker_pitch": -30.0,
+          "targets": [
+            { "yaw": 153.0, "pitch": -32.0, "radius": 12.5 },
+            { "yaw": 141.0, "pitch": -8.0, "radius": 10.0 }
+          ]
+        },
+        {
+          "id": "home_stove_child",
+          "title": "Panela com cabo para fora e criança",
+          "tip": "Vire os cabos das panelas para dentro do fogão e mantenha supervisão ativa.",
+          "marker_yaw": -173.0,
+          "marker_pitch": -2.0,
+          "targets": [
+            { "yaw": -169.0, "pitch": -7.0, "radius": 12.0 },
+            { "yaw": 178.0, "pitch": 6.0, "radius": 10.5 },
+            { "yaw": 165.0, "pitch": 2.0, "radius": 10.5 }
+          ]
+        },
+        {
+          "id": "home_knife",
+          "title": "Faca afiada na beirada da bancada",
+          "tip": "Guarde facas e objetos perfurocortantes longe das bordas e de crianças.",
+          "marker_yaw": -152.0,
+          "marker_pitch": -4.0,
+          "targets": [
+            { "yaw": -152.0, "pitch": -4.0, "radius": 9.5 }
+          ]
+        },
+        {
+          "id": "home_chemicals",
+          "title": "Produtos químicos ao alcance no piso",
+          "tip": "Armazene produtos de limpeza fechados em armários altos e trancados.",
+          "marker_yaw": -142.0,
+          "marker_pitch": -31.0,
+          "targets": [
+            { "yaw": -142.0, "pitch": -31.0, "radius": 11.0 }
+          ]
+        },
+        {
+          "id": "home_iron_smoke",
+          "title": "Ferro ligado queimando roupa",
+          "tip": "Desligue o ferro da tomada imediatamente após o uso; nunca o deixe sem atenção.",
+          "marker_yaw": -109.0,
+          "marker_pitch": -8.0,
+          "targets": [
+            { "yaw": -109.0, "pitch": -8.0, "radius": 13.0 }
+          ]
+        },
+        {
+          "id": "home_medicines",
+          "title": "Remédios abertos e fio desencapado",
+          "tip": "Mantenha medicamentos longe do alcance infantil e descarte cabos desencapados.",
+          "marker_yaw": -68.0,
+          "marker_pitch": -22.0,
+          "targets": [
+            { "yaw": -68.0, "pitch": -22.0, "radius": 12.0 },
+            { "yaw": -54.0, "pitch": -35.0, "radius": 9.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traffic",
+      "title": "Segurança no Trânsito",
+      "subtitle": "Via Urbana 360° em Alta Definição",
+      "briefing": "Gire em 360° na ilha de observação para analisar pedestres, carros, motos, ciclistas e ônibus ao seu redor.\nAponte o laser verde para as infrações/riscos e aperte o GATILHO (ou botão A/X) para encontrar 7 ERROS em 1 minuto!",
+      "panorama": "res://assets/panoramas/traffic_360.jpg",
+      "hazards": [
+        {
+          "id": "traffic_jaywalking_phone",
+          "title": "Travessia fora da faixa com celular",
+          "tip": "Atravesse somente na faixa de pedestres, sem celular ou fones de ouvido.",
+          "marker_yaw": -19.0,
+          "marker_pitch": -6.0,
+          "targets": [
+            { "yaw": -19.0, "pitch": -6.0, "radius": 11.5 }
+          ]
+        },
+        {
+          "id": "traffic_arm_window",
+          "title": "Braço pendurado para fora do carro",
+          "tip": "Mantenha braços e mãos sempre no interior do veículo em movimento.",
+          "marker_yaw": 20.0,
+          "marker_pitch": -6.0,
+          "targets": [
+            { "yaw": 20.0, "pitch": -6.0, "radius": 11.5 }
+          ]
+        },
+        {
+          "id": "traffic_ramp_blocked",
+          "title": "Veículo bloqueando faixa e rampa",
+          "tip": "Nunca pare sobre a faixa de pedestres ou rampas de acessibilidade.",
+          "marker_yaw": 36.0,
+          "marker_pitch": -22.0,
+          "targets": [
+            { "yaw": 36.0, "pitch": -22.0, "radius": 12.5 },
+            { "yaw": 12.0, "pitch": -34.0, "radius": 10.5 },
+            { "yaw": 95.0, "pitch": -28.0, "radius": 12.5 }
+          ]
+        },
+        {
+          "id": "traffic_no_helmet",
+          "title": "Motociclista sem capacete",
+          "tip": "Use sempre o capacete certificado na cabeça e com a cinta afivelada.",
+          "marker_yaw": 72.0,
+          "marker_pitch": -2.0,
+          "targets": [
+            { "yaw": 72.0, "pitch": -3.0, "radius": 11.0 }
+          ]
+        },
+        {
+          "id": "traffic_driver_phone",
+          "title": "Motorista no celular e sem cinto",
+          "tip": "Celular ao volante multiplica acidentes; afivele o cinto antes de sair.",
+          "marker_yaw": 118.0,
+          "marker_pitch": -1.0,
+          "targets": [
+            { "yaw": 118.0, "pitch": -2.0, "radius": 12.5 }
+          ]
+        },
+        {
+          "id": "traffic_moto_ladder",
+          "title": "Carga perigosa na motocicleta",
+          "tip": "Transportar escadas ou cargas largas na moto coloca toda a via em perigo.",
+          "marker_yaw": 172.0,
+          "marker_pitch": -11.0,
+          "targets": [
+            { "yaw": 171.0, "pitch": -12.0, "radius": 13.5 },
+            { "yaw": -175.0, "pitch": -12.0, "radius": 10.0 }
+          ]
+        },
+        {
+          "id": "traffic_red_light_bus",
+          "title": "Travessia no sinal vermelho",
+          "tip": "Respeite o semáforo de pedestres e redobre o cuidado perto de ônibus.",
+          "marker_yaw": -155.0,
+          "marker_pitch": -8.0,
+          "targets": [
+            { "yaw": -155.0, "pitch": -10.0, "radius": 12.5 },
+            { "yaw": -153.0, "pitch": 36.0, "radius": 8.5 }
+          ]
+        },
+        {
+          "id": "traffic_truck_blindspot",
+          "title": "Pedestre em ponto cego de caminhão",
+          "tip": "Evite atravessar encostado à frente ou traseira de caminhões.",
+          "marker_yaw": -117.0,
+          "marker_pitch": -3.0,
+          "targets": [
+            { "yaw": -117.0, "pitch": -3.0, "radius": 11.0 }
+          ]
+        },
+        {
+          "id": "traffic_child_window",
+          "title": "Criança solta na janela do carro",
+          "tip": "Crianças devem ser transportadas sentadas com cadeirinha/cinto afivelado.",
+          "marker_yaw": -82.0,
+          "marker_pitch": -3.0,
+          "targets": [
+            { "yaw": -82.0, "pitch": -4.0, "radius": 11.5 }
+          ]
+        },
+        {
+          "id": "traffic_wrongway_bike",
+          "title": "Ciclista na contramão sem capacete",
+          "tip": "Bicicletas devem circular no sentido da via e com equipamentos de segurança.",
+          "marker_yaw": -55.0,
+          "marker_pitch": 2.0,
+          "targets": [
+            { "yaw": -55.0, "pitch": 2.0, "radius": 10.0 }
+          ]
+        }
+      ]
+    }
+  ]
+}

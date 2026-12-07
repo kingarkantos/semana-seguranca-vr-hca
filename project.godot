@@ -1,0 +1,32 @@
+; Engine configuration file.
+; Semana da Seguranca VR - Grupo Solda & Roda HCA
+
+config_version=5
+
+[application]
+
+config/name="Semana da Segurança VR - HCA"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+config/icon="res://assets/ui/icon_512.png"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=2
+
+[xr]
+
+openxr/enabled=true
+openxr/reference_space=1
+openxr/foveation_level=2
+openxr/foveation_dynamic=true
+openxr/extensions/meta/color_space/starting_color_space=3
+shaders/enabled=true
